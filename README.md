@@ -15,7 +15,7 @@ Salary data is only useful when you can see what drives it. This project summari
 
 ## 🖼️ Dashboard Preview
 
-> Add screenshots to an `images/` folder and update the paths below.
+![My Image] Dashboad Image(Job_salary_prediction).png
 
 [Dashboard]
 
