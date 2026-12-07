@@ -15,8 +15,7 @@ Salary data is only useful when you can see what drives it. This project summari
 
 ## 🖼️ Dashboard Preview
 
-![My Image] Dashboad Image(Job_salary_prediction).png
-
+![image alt](https://github.com/jasmin9021/Job-salary-analysis-excel/blob/51ff75446c313438f69fac4005d4f61968ae64c5/Dashboard%20Image(Job_salary_prediction).png)
 [Dashboard]
 
 ## 📂 Dataset
