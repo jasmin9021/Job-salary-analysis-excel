@@ -91,9 +91,9 @@ These figures come from the full 250,000-row dataset.
 
 ```
 job-salary-analysis-excel/
-├── Excel-Dashboard.xlsx          # Excel workbook (dataset, pivots, charts, dashboard)
-├── images/          # Dashboard screenshots
-└── README.md
+├──images/          # Dashboard screenshots
+├──Excel-Dashboard.xlsx          # Excel workbook (dataset, pivots, charts, dashboard) 
+└──README.md
 ```
 
 ## 👩‍💻 Author
