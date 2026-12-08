@@ -15,7 +15,7 @@ Salary data is only useful when you can see what drives it. This project summari
 
 ## 🖼️ Dashboard Preview
 
-![image alt](Excel Dashboard image.png)
+![Dashboard Preview](Excel Dashboard image.png)
 [Dashboard]
 
 ## 📂 Dataset
